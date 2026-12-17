@@ -1,0 +1,29 @@
+{
+  "name": "swiggy-splitcart-firstbite-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:lan": "vite --host",
+    "build": "vite build",
+    "build:single": "vite build --mode single",
+    "preview": "vite preview",
+    "demo": "vite build && node server/index.js",
+    "start": "node server/index.js",
+    "test": "node --test src/lib/billing.test.js src/lib/firstbite.test.js src/lib/joinLink.test.js server/rooms.test.js"
+  },
+  "dependencies": {
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "jsqr": "^1.4.0",
+    "lucide-react": "^1.92.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11",
+    "vite-plugin-singlefile": "^2.0.3"
+  }
+}
